@@ -1,0 +1,66 @@
+# Call Back Form Backend Environment Variables
+# Copy this file to .env and fill in your actual values
+
+# Server Configuration
+PORT=3000
+NODE_ENV=development
+
+# CORS Settings
+ALLOWED_ORIGINS=http://localhost:3000,https://yourdomain.com
+
+# Email Configuration
+EMAIL_USER=your-email@gmail.com
+EMAIL_APP_PASSWORD=your-app-password
+EMAIL_FROM=noreply@yourcompany.com
+
+# Alternative SMTP Configuration (uncomment if not using Gmail)
+# SMTP_HOST=smtp.yourprovider.com
+# SMTP_PORT=587
+# SMTP_USER=your-smtp-username
+# SMTP_PASS=your-smtp-password
+
+# Team Notification
+TEAM_EMAIL=team@yourcompany.com
+
+# HubSpot Integration
+HUBSPOT_ENABLED=false
+HUBSPOT_ACCESS_TOKEN=your-hubspot-access-token
+
+# Salesforce Integration
+SALESFORCE_ENABLED=false
+SF_LOGIN_URL=https://login.salesforce.com
+SF_USERNAME=your-salesforce-username
+SF_PASSWORD=your-salesforce-password
+SF_SECURITY_TOKEN=your-salesforce-security-token
+
+# Google Sheets Integration
+GOOGLE_SHEETS_ENABLED=false
+GOOGLE_SERVICE_ACCOUNT_KEY_PATH=path/to/service-account-key.json
+GOOGLE_SHEET_ID=your-google-sheet-id
+
+# SendGrid Integration (Alternative to Nodemailer)
+SENDGRID_ENABLED=false
+SENDGRID_API_KEY=your-sendgrid-api-key
+SENDGRID_FROM_EMAIL=noreply@yourcompany.com
+
+# Mailgun Integration (Alternative to Nodemailer)
+MAILGUN_ENABLED=false
+MAILGUN_API_KEY=your-mailgun-api-key
+MAILGUN_DOMAIN=your-mailgun-domain
+
+# Security Settings
+RATE_LIMIT_WINDOW_MS=900000
+RATE_LIMIT_MAX_REQUESTS=5
+
+# Database Configuration (if using MongoDB)
+MONGODB_URI=mongodb://localhost:27017/callback-form
+MONGODB_DB_NAME=callback-form
+
+# Logging
+LOG_LEVEL=info
+LOG_FILE=logs/app.log
+
+# SSL/TLS (for production)
+SSL_KEY_PATH=path/to/ssl/private-key.pem
+SSL_CERT_PATH=path/to/ssl/certificate.pem
+SSL_ENABLED=false

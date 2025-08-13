@@ -1,0 +1,637 @@
+{
+  "version": "0.4",
+  "title": "Call Back Request Form",
+  "type": "form",
+  "content": [
+    {
+      "id": "form-container",
+      "elType": "container",
+      "settings": {
+        "layout": "boxed",
+        "content_width": "boxed",
+        "content_width_size": "600",
+        "background_background": "classic",
+        "background_color": "#ffffff",
+        "border_radius": {
+          "unit": "px",
+          "top": "16",
+          "right": "16",
+          "bottom": "16",
+          "left": "16",
+          "isLinked": true
+        },
+        "box_shadow_box_shadow_type": "yes",
+        "box_shadow_box_shadow": {
+          "horizontal": "0",
+          "vertical": "20",
+          "blur": "25",
+          "spread": "0",
+          "color": "rgba(0,0,0,0.1)"
+        },
+        "padding": {
+          "unit": "px",
+          "top": "40",
+          "right": "40",
+          "bottom": "40",
+          "left": "40",
+          "isLinked": true
+        },
+        "margin": {
+          "unit": "px",
+          "top": "0",
+          "right": "auto",
+          "bottom": "30",
+          "left": "auto"
+        }
+      },
+      "elements": [
+        {
+          "id": "branding-header",
+          "elType": "container",
+          "settings": {
+            "content_width": "boxed",
+            "background_background": "classic",
+            "background_color": "#ffffff",
+            "border_radius": {
+              "unit": "px",
+              "top": "16",
+              "right": "16",
+              "bottom": "16",
+              "left": "16",
+              "isLinked": true
+            },
+            "box_shadow_box_shadow_type": "yes",
+            "box_shadow_box_shadow": {
+              "horizontal": "0",
+              "vertical": "4",
+              "blur": "6",
+              "spread": "0",
+              "color": "rgba(0,0,0,0.1)"
+            },
+            "padding": {
+              "unit": "px",
+              "top": "30",
+              "right": "20",
+              "bottom": "30",
+              "left": "20",
+              "isLinked": true
+            },
+            "margin": {
+              "unit": "px",
+              "top": "0",
+              "right": "0",
+              "bottom": "40",
+              "left": "0"
+            },
+            "text_align": "center"
+          },
+          "elements": [
+            {
+              "id": "company-logo",
+              "elType": "widget",
+              "widgetType": "image",
+              "settings": {
+                "image": {
+                  "url": "{{placeholder-logo.png}}",
+                  "id": "",
+                  "alt": "Company Logo"
+                },
+                "image_size": "custom",
+                "image_custom_dimension": {
+                  "width": "200",
+                  "height": "60"
+                },
+                "image_max_width": {
+                  "unit": "px",
+                  "size": "200"
+                },
+                "align": "center",
+                "margin": {
+                  "unit": "px",
+                  "top": "0",
+                  "right": "0",
+                  "bottom": "20",
+                  "left": "0"
+                }
+              }
+            },
+            {
+              "id": "form-title",
+              "elType": "widget",
+              "widgetType": "heading",
+              "settings": {
+                "title": "Request a Call Back",
+                "header_size": "h1",
+                "align": "center",
+                "typography_typography": "custom",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": "32",
+                  "sizes": []
+                },
+                "typography_font_weight": "700",
+                "typography_text_color": "#1e293b",
+                "margin": {
+                  "unit": "px",
+                  "top": "0",
+                  "right": "0",
+                  "bottom": "8",
+                  "left": "0"
+                }
+              }
+            },
+            {
+              "id": "form-subtitle",
+              "elType": "widget",
+              "widgetType": "heading",
+              "settings": {
+                "title": "We'll get back to you as soon as possible",
+                "header_size": "h3",
+                "align": "center",
+                "typography_typography": "custom",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": "18",
+                  "sizes": []
+                },
+                "typography_font_weight": "400",
+                "typography_text_color": "#64748b"
+              }
+            }
+          ]
+        },
+        {
+          "id": "callback-form",
+          "elType": "widget",
+          "widgetType": "form",
+          "settings": {
+            "form_name": "callback_form",
+            "form_id": "callback-form",
+            "custom_messages": "yes",
+            "success_message": "Thank you! Your call back request has been submitted successfully. We'll contact you at your preferred time.",
+            "error_message": "There was an error submitting your request. Please try again.",
+            "required_field_message": "This field is required.",
+            "invalid_message": "There is a problem with the field.",
+            "custom_style": "yes",
+            "button_text": "Submit Request",
+            "button_size": "lg",
+            "button_type": "submit",
+            "button_text_color": "#ffffff",
+            "button_background_color": "#2563eb",
+            "button_hover_background_color": "#1d4ed8",
+            "button_border_radius": {
+              "unit": "px",
+              "top": "8",
+              "right": "8",
+              "bottom": "8",
+              "left": "8",
+              "isLinked": true
+            },
+            "button_padding": {
+              "unit": "px",
+              "top": "16",
+              "right": "24",
+              "bottom": "16",
+              "left": "24",
+              "isLinked": true
+            },
+            "button_typography_typography": "custom",
+            "button_typography_font_size": {
+              "unit": "px",
+              "size": "18",
+              "sizes": []
+            },
+            "button_typography_font_weight": "600",
+            "field_background_color": "#ffffff",
+            "field_border_color": "#e2e8f0",
+            "field_border_width": {
+              "unit": "px",
+              "top": "2",
+              "right": "2",
+              "bottom": "2",
+              "left": "2",
+              "isLinked": true
+            },
+            "field_border_radius": {
+              "unit": "px",
+              "top": "8",
+              "right": "8",
+              "bottom": "8",
+              "left": "8",
+              "isLinked": true
+            },
+            "field_text_color": "#1e293b",
+            "field_typography_typography": "custom",
+            "field_typography_font_size": {
+              "unit": "px",
+              "size": "16",
+              "sizes": []
+            },
+            "label_color": "#1e293b",
+            "label_typography_typography": "custom",
+            "label_typography_font_size": {
+              "unit": "px",
+              "size": "16",
+              "sizes": []
+            },
+            "label_typography_font_weight": "600",
+            "spacing": {
+              "unit": "px",
+              "top": "24",
+              "right": "0",
+              "bottom": "0",
+              "left": "0"
+            }
+          },
+          "elements": [
+            {
+              "id": "full-name-field",
+              "elType": "control",
+              "controlType": "text",
+              "settings": {
+                "field_label": "Full Name",
+                "placeholder": "Enter your full name",
+                "required": "true",
+                "field_size": "md",
+                "field_width": "100",
+                "field_padding": {
+                  "unit": "px",
+                  "top": "12",
+                  "right": "16",
+                  "bottom": "12",
+                  "left": "16",
+                  "isLinked": true
+                }
+              }
+            },
+            {
+              "id": "email-field",
+              "elType": "control",
+              "controlType": "email",
+              "settings": {
+                "field_label": "Email Address",
+                "placeholder": "Enter your email address",
+                "required": "true",
+                "field_size": "md",
+                "field_width": "100",
+                "field_padding": {
+                  "unit": "px",
+                  "top": "12",
+                  "right": "16",
+                  "bottom": "12",
+                  "left": "16",
+                  "isLinked": true
+                }
+              }
+            },
+            {
+              "id": "phone-field",
+              "elType": "control",
+              "controlType": "tel",
+              "settings": {
+                "field_label": "Phone Number",
+                "placeholder": "Enter your phone number",
+                "required": "true",
+                "field_size": "md",
+                "field_width": "100",
+                "field_padding": {
+                  "unit": "px",
+                  "top": "12",
+                  "right": "16",
+                  "bottom": "12",
+                  "left": "16",
+                  "isLinked": true
+                }
+              }
+            },
+            {
+              "id": "date-time-row",
+              "elType": "container",
+              "settings": {
+                "structure": "20",
+                "gap": "medium",
+                "margin": {
+                  "unit": "px",
+                  "top": "0",
+                  "right": "0",
+                  "bottom": "0",
+                  "left": "0"
+                }
+              },
+              "elements": [
+                {
+                  "id": "callback-date-field",
+                  "elType": "control",
+                  "controlType": "date",
+                  "settings": {
+                    "field_label": "Preferred Date",
+                    "required": "true",
+                    "field_size": "md",
+                    "field_width": "100",
+                    "field_padding": {
+                      "unit": "px",
+                      "top": "12",
+                      "right": "16",
+                      "bottom": "12",
+                      "left": "16",
+                      "isLinked": true
+                    }
+                  }
+                },
+                {
+                  "id": "callback-time-field",
+                  "elType": "control",
+                  "controlType": "select",
+                  "settings": {
+                    "field_label": "Preferred Time",
+                    "placeholder": "Select time",
+                    "required": "true",
+                    "field_size": "md",
+                    "field_width": "100",
+                    "field_padding": {
+                      "unit": "px",
+                      "top": "12",
+                      "right": "16",
+                      "bottom": "12",
+                      "left": "16",
+                      "isLinked": true
+                    },
+                    "field_options": [
+                      {
+                        "option_label": "Select time",
+                        "option_value": ""
+                      },
+                      {
+                        "option_label": "9:00 AM",
+                        "option_value": "09:00"
+                      },
+                      {
+                        "option_label": "10:00 AM",
+                        "option_value": "10:00"
+                      },
+                      {
+                        "option_label": "11:00 AM",
+                        "option_value": "11:00"
+                      },
+                      {
+                        "option_label": "12:00 PM",
+                        "option_value": "12:00"
+                      },
+                      {
+                        "option_label": "1:00 PM",
+                        "option_value": "13:00"
+                      },
+                      {
+                        "option_label": "2:00 PM",
+                        "option_value": "14:00"
+                      },
+                      {
+                        "option_label": "3:00 PM",
+                        "option_value": "15:00"
+                      },
+                      {
+                        "option_label": "4:00 PM",
+                        "option_value": "16:00"
+                      },
+                      {
+                        "option_label": "5:00 PM",
+                        "option_value": "17:00"
+                      }
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "id": "reason-field",
+              "elType": "control",
+              "controlType": "select",
+              "settings": {
+                "field_label": "Reason for Call Back",
+                "placeholder": "Select a reason",
+                "required": "true",
+                "field_size": "md",
+                "field_width": "100",
+                "field_padding": {
+                  "unit": "px",
+                  "top": "12",
+                  "right": "16",
+                  "bottom": "12",
+                  "left": "16",
+                  "isLinked": true
+                },
+                "field_options": [
+                  {
+                    "option_label": "Select a reason",
+                    "option_value": ""
+                  },
+                  {
+                    "option_label": "General Inquiry",
+                    "option_value": "general"
+                  },
+                  {
+                    "option_label": "Sales Question",
+                    "option_value": "sales"
+                  },
+                  {
+                    "option_label": "Technical Support",
+                    "option_value": "support"
+                  },
+                  {
+                    "option_label": "Partnership Opportunity",
+                    "option_value": "partnership"
+                  },
+                  {
+                    "option_label": "Other",
+                    "option_value": "other"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "other-reason-field",
+              "elType": "control",
+              "controlType": "textarea",
+              "settings": {
+                "field_label": "Please specify",
+                "placeholder": "Please provide more details about your inquiry...",
+                "required": "false",
+                "field_size": "md",
+                "field_width": "100",
+                "rows": "3",
+                "field_padding": {
+                  "unit": "px",
+                  "top": "12",
+                  "right": "16",
+                  "bottom": "12",
+                  "left": "16",
+                  "isLinked": true
+                },
+                "css_classes": "other-reason-field",
+                "custom_css": "display: none;"
+              }
+            },
+            {
+              "id": "description-field",
+              "elType": "control",
+              "controlType": "textarea",
+              "settings": {
+                "field_label": "Brief Description",
+                "placeholder": "Please provide any additional details that would help us prepare for your call...",
+                "required": "false",
+                "field_size": "md",
+                "field_width": "100",
+                "rows": "4",
+                "field_padding": {
+                  "unit": "px",
+                  "top": "12",
+                  "right": "16",
+                  "bottom": "12",
+                  "left": "16",
+                  "isLinked": true
+                }
+              }
+            },
+            {
+              "id": "urgency-field",
+              "elType": "control",
+              "controlType": "radio",
+              "settings": {
+                "field_label": "Urgency Level",
+                "required": "false",
+                "field_size": "md",
+                "field_width": "100",
+                "field_options": [
+                  {
+                    "option_label": "Low",
+                    "option_value": "low"
+                  },
+                  {
+                    "option_label": "Medium",
+                    "option_value": "medium"
+                  },
+                  {
+                    "option_label": "High",
+                    "option_value": "high"
+                  }
+                ],
+                "default_value": "low"
+              }
+            },
+            {
+              "id": "newsletter-field",
+              "elType": "control",
+              "controlType": "checkbox",
+              "settings": {
+                "field_label": "Subscribe to our newsletter for updates and insights",
+                "required": "false",
+                "field_size": "md",
+                "field_width": "100",
+                "default_value": "false"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "page_settings": {
+    "background_background": "classic",
+    "background_color": "#f8fafc",
+    "padding": {
+      "unit": "px",
+      "top": "20",
+      "right": "20",
+      "bottom": "20",
+      "left": "20",
+      "isLinked": true
+    }
+  },
+  "form_settings": {
+    "form_name": "callback_form",
+    "form_id": "callback-form",
+    "custom_messages": "yes",
+    "success_message": "Thank you! Your call back request has been submitted successfully. We'll contact you at your preferred time.",
+    "error_message": "There was an error submitting your request. Please try again.",
+    "required_field_message": "This field is required.",
+    "invalid_message": "There is a problem with the field.",
+    "custom_style": "yes",
+    "button_text": "Submit Request",
+    "button_size": "lg",
+    "button_type": "submit",
+    "button_text_color": "#ffffff",
+    "button_background_color": "#2563eb",
+    "button_hover_background_color": "#1d4ed8",
+    "button_border_radius": {
+      "unit": "px",
+      "top": "8",
+      "right": "8",
+      "bottom": "8",
+      "left": "8",
+      "isLinked": true
+    },
+    "button_padding": {
+      "unit": "px",
+      "top": "16",
+      "right": "24",
+      "bottom": "16",
+      "left": "24",
+      "isLinked": true
+    },
+    "button_typography_typography": "custom",
+    "button_typography_font_size": {
+      "unit": "px",
+      "size": "18",
+      "sizes": []
+    },
+    "button_typography_font_weight": "600",
+    "field_background_color": "#ffffff",
+    "field_border_color": "#e2e8f0",
+    "field_border_width": {
+      "unit": "px",
+      "top": "2",
+      "right": "2",
+      "bottom": "2",
+      "left": "2",
+      "isLinked": true
+    },
+    "field_border_radius": {
+      "unit": "px",
+      "top": "8",
+      "right": "8",
+      "bottom": "8",
+      "left": "8",
+      "isLinked": true
+    },
+    "field_text_color": "#1e293b",
+    "field_typography_typography": "custom",
+    "field_typography_font_size": {
+      "unit": "px",
+      "size": "16",
+      "sizes": []
+    },
+    "label_color": "#1e293b",
+    "label_typography_typography": "custom",
+    "label_typography_font_size": {
+      "unit": "px",
+              "size": "16",
+              "sizes": []
+            },
+            "label_typography_font_weight": "600"
+          }
+        }
+      }
+    ]
+  },
+  "form_settings": {
+    "form_name": "callback_form",
+    "form_id": "callback-form",
+    "custom_messages": "yes",
+    "success_message": "Thank you! Your call back request has been submitted successfully. We'll contact you at your preferred time.",
+    "error_message": "There was an error submitting your request. Please try again.",
+    "required_field_message": "This field is required.",
+    "invalid_message": "There is a problem with the field.",
+    "custom_css": "yes",
+    "custom_css_code": "/* Custom CSS for Call Back Form */\n\n/* Show/hide other reason field based on reason selection */\n.elementor-form .other-reason-field {\n  display: none;\n}\n\n.elementor-form .other-reason-field.show {\n  display: block;\n}\n\n/* Custom styling for form container */\n.elementor-form {\n  max-width: 600px;\n  margin: 0 auto;\n}\n\n/* Responsive adjustments */\n@media (max-width: 768px) {\n  .elementor-form .elementor-column {\n    width: 100% !important;\n  }\n  \n  .elementor-form .elementor-column + .elementor-column {\n    margin-top: 20px;\n  }\n}\n\n/* Custom animations */\n.elementor-form {\n  animation: slideUp 0.6s ease-out;\n}\n\n@keyframes slideUp {\n  from {\n    opacity: 0;\n    transform: translateY(30px);\n  }\n  to {\n    opacity: 1;\n    transform: translateY(0);\n  }\n}"
+  }
+}

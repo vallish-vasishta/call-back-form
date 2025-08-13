@@ -1,0 +1,205 @@
+{
+  "version": "0.4",
+  "title": "Call Back Form",
+  "type": "form",
+  "content": [
+    {
+      "id": "form-widget",
+      "elType": "widget",
+      "widgetType": "form",
+      "settings": {
+        "form_name": "callback_form",
+        "form_id": "callback-form",
+        "custom_messages": "yes",
+        "success_message": "Thank you! Your call back request has been submitted successfully.",
+        "error_message": "There was an error. Please try again.",
+        "required_field_message": "This field is required.",
+        "invalid_message": "There is a problem with the field.",
+        "custom_style": "yes",
+        "button_text": "Submit Request",
+        "button_size": "lg",
+        "button_type": "submit",
+        "button_text_color": "#ffffff",
+        "button_background_color": "#2563eb",
+        "button_hover_background_color": "#1d4ed8",
+        "button_border_radius": {
+          "unit": "px",
+          "top": "8",
+          "right": "8",
+          "bottom": "8",
+          "left": "8",
+          "isLinked": true
+        },
+        "field_background_color": "#ffffff",
+        "field_border_color": "#e2e8f0",
+        "field_border_width": {
+          "unit": "px",
+          "top": "2",
+          "right": "2",
+          "bottom": "2",
+          "left": "2",
+          "isLinked": true
+        },
+        "field_border_radius": {
+          "unit": "px",
+          "top": "8",
+          "right": "8",
+          "bottom": "8",
+          "left": "8",
+          "isLinked": true
+        },
+        "field_text_color": "#1e293b",
+        "label_color": "#1e293b"
+      },
+      "elements": [
+        {
+          "id": "full-name",
+          "elType": "control",
+          "controlType": "text",
+          "settings": {
+            "field_label": "Full Name",
+            "placeholder": "Enter your full name",
+            "required": "true",
+            "field_size": "md",
+            "field_width": "100"
+          }
+        },
+        {
+          "id": "email",
+          "elType": "control",
+          "controlType": "email",
+          "settings": {
+            "field_label": "Email Address",
+            "placeholder": "Enter your email address",
+            "required": "true",
+            "field_size": "md",
+            "field_width": "100"
+          }
+        },
+        {
+          "id": "phone",
+          "elType": "control",
+          "controlType": "tel",
+          "settings": {
+            "field_label": "Phone Number",
+            "placeholder": "Enter your phone number",
+            "required": "true",
+            "field_size": "md",
+            "field_width": "100"
+          }
+        },
+        {
+          "id": "callback-date",
+          "elType": "control",
+          "controlType": "date",
+          "settings": {
+            "field_label": "Preferred Date",
+            "required": "true",
+            "field_size": "md",
+            "field_width": "50"
+          }
+        },
+        {
+          "id": "callback-time",
+          "elType": "control",
+          "controlType": "select",
+          "settings": {
+            "field_label": "Preferred Time",
+            "placeholder": "Select time",
+            "required": "true",
+            "field_size": "md",
+            "field_width": "50",
+            "field_options": [
+              {"option_label": "Select time", "option_value": ""},
+              {"option_label": "9:00 AM", "option_value": "09:00"},
+              {"option_label": "10:00 AM", "option_value": "10:00"},
+              {"option_label": "11:00 AM", "option_value": "11:00"},
+              {"option_label": "12:00 PM", "option_value": "12:00"},
+              {"option_label": "1:00 PM", "option_value": "13:00"},
+              {"option_label": "2:00 PM", "option_value": "14:00"},
+              {"option_label": "3:00 PM", "option_value": "15:00"},
+              {"option_label": "4:00 PM", "option_value": "16:00"},
+              {"option_label": "5:00 PM", "option_value": "17:00"}
+            ]
+          }
+        },
+        {
+          "id": "reason",
+          "elType": "control",
+          "controlType": "select",
+          "settings": {
+            "field_label": "Reason for Call Back",
+            "placeholder": "Select a reason",
+            "required": "true",
+            "field_size": "md",
+            "field_width": "100",
+            "field_options": [
+              {"option_label": "Select a reason", "option_value": ""},
+              {"option_label": "General Inquiry", "option_value": "general"},
+              {"option_label": "Sales Question", "option_value": "sales"},
+              {"option_label": "Technical Support", "option_value": "support"},
+              {"option_label": "Partnership Opportunity", "option_value": "partnership"},
+              {"option_label": "Other", "option_value": "other"}
+            ]
+          }
+        },
+        {
+          "id": "other-reason",
+          "elType": "control",
+          "controlType": "textarea",
+          "settings": {
+            "field_label": "Please specify",
+            "placeholder": "Please provide more details...",
+            "required": "false",
+            "field_size": "md",
+            "field_width": "100",
+            "rows": "3",
+            "css_classes": "other-reason-field"
+          }
+        },
+        {
+          "id": "description",
+          "elType": "control",
+          "controlType": "textarea",
+          "settings": {
+            "field_label": "Brief Description",
+            "placeholder": "Additional details that would help us...",
+            "required": "false",
+            "field_size": "md",
+            "field_width": "100",
+            "rows": "4"
+          }
+        },
+        {
+          "id": "urgency",
+          "elType": "control",
+          "controlType": "radio",
+          "settings": {
+            "field_label": "Urgency Level",
+            "required": "false",
+            "field_size": "md",
+            "field_width": "100",
+            "field_options": [
+              {"option_label": "Low", "option_value": "low"},
+              {"option_label": "Medium", "option_value": "medium"},
+              {"option_label": "High", "option_value": "high"}
+            ],
+            "default_value": "low"
+          }
+        },
+        {
+          "id": "newsletter",
+          "elType": "control",
+          "controlType": "checkbox",
+          "settings": {
+            "field_label": "Subscribe to our newsletter",
+            "required": "false",
+            "field_size": "md",
+            "field_width": "100",
+            "default_value": "false"
+          }
+        }
+      ]
+    }
+  ]
+}

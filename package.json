@@ -1,0 +1,49 @@
+{
+  "name": "callback-form-backend",
+  "version": "1.0.0",
+  "description": "Backend server for handling call back form submissions with email notifications and CRM integration",
+  "main": "backend-example.js",
+  "scripts": {
+    "start": "node backend-example.js",
+    "dev": "nodemon backend-example.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "callback-form",
+    "lead-generation",
+    "email-notifications",
+    "crm-integration",
+    "express",
+    "nodejs"
+  ],
+  "author": "Your Name",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.18.2",
+    "cors": "^2.8.5",
+    "helmet": "^7.1.0",
+    "express-rate-limit": "^7.1.5",
+    "nodemailer": "^6.9.7",
+    "googleapis": "^128.0.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.2"
+  },
+  "optionalDependencies": {
+    "@hubspot/api-client": "^9.0.0",
+    "jsforce": "^1.11.1",
+    "mongoose": "^8.0.3"
+  },
+  "engines": {
+    "node": ">=16.0.0",
+    "npm": ">=8.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yourusername/callback-form.git"
+  },
+  "bugs": {
+    "url": "https://github.com/yourusername/callback-form/issues"
+  },
+  "homepage": "https://github.com/yourusername/callback-form#readme"
+}

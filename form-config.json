@@ -1,0 +1,451 @@
+{
+  "form": {
+    "id": "callback-form",
+    "name": "Call Back Request Form",
+    "version": "1.0.0",
+    "description": "Professional call back request form with conditional logic and validation",
+    "category": "lead-generation",
+    "tags": ["callback", "lead", "contact", "sales"]
+  },
+  "branding": {
+    "logo": {
+      "placeholder": "placeholder-logo.png",
+      "description": "Company logo image (PNG, JPG, SVG)",
+      "maxDimensions": {
+        "width": 200,
+        "height": 60
+      }
+    },
+    "title": {
+      "default": "Request a Call Back",
+      "description": "Main form heading",
+      "customizable": true
+    },
+    "subtitle": {
+      "default": "We'll get back to you as soon as possible",
+      "description": "Form description text",
+      "customizable": true
+    },
+    "colors": {
+      "primary": {
+        "default": "#2563eb",
+        "description": "Primary brand color for buttons and highlights",
+        "customizable": true
+      },
+      "primaryHover": {
+        "default": "#1d4ed8",
+        "description": "Primary color hover state",
+        "customizable": true
+      },
+      "secondary": {
+        "default": "#64748b",
+        "description": "Secondary text color",
+        "customizable": true
+      },
+      "accent": {
+        "default": "#f59e0b",
+        "description": "Accent color for highlights",
+        "customizable": true
+      },
+      "success": {
+        "default": "#10b981",
+        "description": "Success message color",
+        "customizable": true
+      },
+      "error": {
+        "default": "#ef4444",
+        "description": "Error message color",
+        "customizable": true
+      }
+    }
+  },
+  "fields": [
+    {
+      "id": "fullName",
+      "name": "fullName",
+      "type": "text",
+      "label": "Full Name",
+      "required": true,
+      "placeholder": "Enter your full name",
+      "validation": {
+        "type": "required",
+        "minLength": 2,
+        "maxLength": 100,
+        "pattern": "^[a-zA-Z\\s\\-']+$"
+      },
+      "styling": {
+        "width": "100%",
+        "order": 1
+      }
+    },
+    {
+      "id": "email",
+      "name": "email",
+      "type": "email",
+      "label": "Email Address",
+      "required": true,
+      "placeholder": "Enter your email address",
+      "validation": {
+        "type": "email",
+        "required": true
+      },
+      "styling": {
+        "width": "100%",
+        "order": 2
+      }
+    },
+    {
+      "id": "phone",
+      "name": "phone",
+      "type": "tel",
+      "label": "Phone Number",
+      "required": true,
+      "placeholder": "Enter your phone number",
+      "validation": {
+        "type": "phone",
+        "required": true,
+        "pattern": "^[\\+]?[1-9][\\d]{0,15}$"
+      },
+      "formatting": {
+        "autoFormat": true,
+        "format": "(###) ###-####"
+      },
+      "styling": {
+        "width": "100%",
+        "order": 3
+      }
+    },
+    {
+      "id": "callbackDate",
+      "name": "callbackDate",
+      "type": "date",
+      "label": "Preferred Date",
+      "required": true,
+      "validation": {
+        "type": "date",
+        "required": true,
+        "minDate": "today",
+        "maxDate": "+30days"
+      },
+      "styling": {
+        "width": "50%",
+        "order": 4,
+        "gridColumn": 1
+      }
+    },
+    {
+      "id": "callbackTime",
+      "name": "callbackTime",
+      "type": "select",
+      "label": "Preferred Time",
+      "required": true,
+      "options": [
+        {"value": "", "label": "Select time"},
+        {"value": "09:00", "label": "9:00 AM"},
+        {"value": "10:00", "label": "10:00 AM"},
+        {"value": "11:00", "label": "11:00 AM"},
+        {"value": "12:00", "label": "12:00 PM"},
+        {"value": "13:00", "label": "1:00 PM"},
+        {"value": "14:00", "label": "2:00 PM"},
+        {"value": "15:00", "label": "3:00 PM"},
+        {"value": "16:00", "label": "4:00 PM"},
+        {"value": "17:00", "label": "5:00 PM"}
+      ],
+      "validation": {
+        "type": "required"
+      },
+      "styling": {
+        "width": "50%",
+        "order": 4,
+        "gridColumn": 2
+      }
+    },
+    {
+      "id": "reason",
+      "name": "reason",
+      "type": "select",
+      "label": "Reason for Call Back",
+      "required": true,
+      "options": [
+        {"value": "", "label": "Select a reason"},
+        {"value": "general", "label": "General Inquiry"},
+        {"value": "sales", "label": "Sales Question"},
+        {"value": "support", "label": "Technical Support"},
+        {"value": "partnership", "label": "Partnership Opportunity"},
+        {"value": "other", "label": "Other"}
+      ],
+      "validation": {
+        "type": "required"
+      },
+      "styling": {
+        "width": "100%",
+        "order": 5
+      }
+    },
+    {
+      "id": "otherReason",
+      "name": "otherReason",
+      "type": "textarea",
+      "label": "Please specify",
+      "required": false,
+      "placeholder": "Please provide more details about your inquiry...",
+      "rows": 3,
+      "conditional": {
+        "showWhen": {
+          "field": "reason",
+          "value": "other"
+        },
+        "required": true
+      },
+      "validation": {
+        "type": "conditional",
+        "minLength": 10,
+        "maxLength": 500
+      },
+      "styling": {
+        "width": "100%",
+        "order": 6,
+        "display": "none"
+      }
+    },
+    {
+      "id": "description",
+      "name": "description",
+      "type": "textarea",
+      "label": "Brief Description",
+      "required": false,
+      "placeholder": "Please provide any additional details that would help us prepare for your call...",
+      "rows": 4,
+      "validation": {
+        "type": "optional",
+        "maxLength": 1000
+      },
+      "styling": {
+        "width": "100%",
+        "order": 7
+      }
+    },
+    {
+      "id": "urgency",
+      "name": "urgency",
+      "type": "radio",
+      "label": "Urgency Level",
+      "required": false,
+      "options": [
+        {"value": "low", "label": "Low"},
+        {"value": "medium", "label": "Medium"},
+        {"value": "high", "label": "High"}
+      ],
+      "defaultValue": "low",
+      "validation": {
+        "type": "optional"
+      },
+      "styling": {
+        "width": "100%",
+        "order": 8,
+        "layout": "horizontal"
+      }
+    },
+    {
+      "id": "newsletter",
+      "name": "newsletter",
+      "type": "checkbox",
+      "label": "Subscribe to our newsletter for updates and insights",
+      "required": false,
+      "defaultValue": false,
+      "validation": {
+        "type": "optional"
+      },
+      "styling": {
+        "width": "100%",
+        "order": 9
+      }
+    }
+  ],
+  "layout": {
+    "type": "responsive",
+    "grid": {
+      "columns": 2,
+      "gap": "20px",
+      "breakpoint": "768px"
+    },
+    "spacing": {
+      "betweenGroups": "24px",
+      "betweenFields": "16px"
+    }
+  },
+  "validation": {
+    "clientSide": true,
+    "serverSide": true,
+    "realTime": true,
+    "rules": {
+      "required": "This field is required",
+      "email": "Please enter a valid email address",
+      "phone": "Please enter a valid phone number",
+      "date": "Please select a future date",
+      "minLength": "Minimum {min} characters required",
+      "maxLength": "Maximum {max} characters allowed"
+    }
+  },
+  "conditionalLogic": [
+    {
+      "id": "other-reason-logic",
+      "trigger": {
+        "field": "reason",
+        "operator": "equals",
+        "value": "other"
+      },
+      "actions": [
+        {
+          "type": "show",
+          "target": "otherReason"
+        },
+        {
+          "type": "setRequired",
+          "target": "otherReason",
+          "value": true
+        }
+      ]
+    },
+    {
+      "id": "hide-other-reason-logic",
+      "trigger": {
+        "field": "reason",
+        "operator": "not_equals",
+        "value": "other"
+      },
+      "actions": [
+        {
+          "type": "hide",
+          "target": "otherReason"
+        },
+        {
+          "type": "setRequired",
+          "target": "otherReason",
+          "value": false
+        },
+        {
+          "type": "clearValue",
+          "target": "otherReason"
+        }
+      ]
+    }
+  ],
+  "submission": {
+    "method": "POST",
+    "endpoint": "/api/callback-requests",
+    "headers": {
+      "Content-Type": "application/json"
+    },
+    "dataMapping": {
+      "lead": {
+        "name": "fullName",
+        "email": "email",
+        "phone": "phone",
+        "preferredDate": "callbackDate",
+        "preferredTime": "callbackTime",
+        "reason": "reason",
+        "otherReason": "otherReason",
+        "description": "description",
+        "urgency": "urgency",
+        "newsletterOptIn": "newsletter"
+      }
+    },
+    "metadata": {
+      "source": "callback-form",
+      "submittedAt": "timestamp",
+      "userAgent": "browser",
+      "ipAddress": "server-side"
+    }
+  },
+  "notifications": {
+    "acknowledgment": {
+      "enabled": true,
+      "type": "email",
+      "template": "callback-acknowledgment",
+      "recipient": "lead",
+      "subject": "Thank you for your call back request",
+      "delay": "immediate"
+    },
+    "internal": {
+      "enabled": true,
+      "type": "email",
+      "template": "callback-internal-notification",
+      "recipient": "team",
+      "subject": "New call back request received",
+      "delay": "immediate"
+    }
+  },
+  "integrations": {
+    "crm": {
+      "enabled": false,
+      "type": "hubspot|salesforce|pipedrive",
+      "endpoint": "",
+      "apiKey": "",
+      "mapping": {
+        "contact": {
+          "firstName": "fullName.split(' ')[0]",
+          "lastName": "fullName.split(' ').slice(1).join(' ')",
+          "email": "email",
+          "phone": "phone"
+        },
+        "deal": {
+          "name": "Call Back Request - {reason}",
+          "stage": "New Lead",
+          "amount": 0,
+          "closeDate": "callbackDate"
+        }
+      }
+    },
+    "spreadsheet": {
+      "enabled": false,
+      "type": "google-sheets|excel-online",
+      "endpoint": "",
+      "credentials": "",
+      "worksheet": "Call Back Requests",
+      "mapping": {
+        "columns": [
+          "Timestamp",
+          "Full Name",
+          "Email",
+          "Phone",
+          "Preferred Date",
+          "Preferred Time",
+          "Reason",
+          "Other Reason",
+          "Description",
+          "Urgency",
+          "Newsletter Opt-in"
+        ]
+      }
+    },
+    "emailService": {
+      "enabled": false,
+      "type": "sendgrid|mailgun|emailjs",
+      "apiKey": "",
+      "endpoint": "",
+      "templates": {
+        "acknowledgment": "template-id-1",
+        "internal": "template-id-2"
+      }
+    }
+  },
+  "settings": {
+    "mobileResponsive": true,
+    "accessibility": {
+      "ariaLabels": true,
+      "keyboardNavigation": true,
+      "screenReader": true
+    },
+    "security": {
+      "csrfProtection": true,
+      "rateLimiting": true,
+      "honeypot": false
+    },
+    "analytics": {
+      "trackSubmissions": true,
+      "trackAbandonment": true,
+      "trackFieldInteractions": false
+    }
+  }
+}
